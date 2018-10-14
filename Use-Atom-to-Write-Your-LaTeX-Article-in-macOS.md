@@ -1,7 +1,7 @@
 I used to use Sublime text 3 to type `LaTeX`, but in this summer I change it into Atom, a editor developed by Github. 
 
 ## TeX Environment 
-Like usual, we need to download the TeX package. You can use <a href="https://www.tug.org/texlive/">TeXLive</a>, <a href='http://www.tug.org/mactex/">MacTeX</a>. As I have mentioned before, `MacTeX` is the Mac version of TeXLive.
+Like usual, we need to download the TeX package. You can use <a href="https://www.tug.org/texlive/">TeXLive</a>, <a href="http://www.tug.org/mactex/">MacTeX</a>. As I have mentioned before, `MacTeX` is the Mac version of TeXLive.
 > “We recommend using the native MacTEX installer instead of the TEXLive installer on Mac OS X, because the native installer makes a few Mac-specific adjustments, in particular to allow easily switching between the various TEX distributions for Mac OS X”
 > from: http://www.tug.org/mactex/
 
