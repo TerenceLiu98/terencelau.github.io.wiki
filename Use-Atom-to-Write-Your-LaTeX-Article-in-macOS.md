@@ -61,6 +61,7 @@ Also, you can download a package called `language-latex` this package can help y
      \frac{1}{2} + \frac{1}{2} &= 1 \\
      \frac{2}{4} &= \frac{1}{2}
 \end{document}
+```
 
 This is the test code, copy it in atom and press: `control + shift + b` you can compile the `.tex` file: 
 [![Screenshot 2018-10-15 at 00.56.48.png](https://i.loli.net/2018/10/15/5bc37555ccdef.png)](https://i.loli.net/2018/10/15/5bc37555ccdef.png)
